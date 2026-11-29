@@ -6,11 +6,11 @@
     "data/source/units.csv": "b31c57b0e8284d6684f32854ec89d8de5b5daa4f4ead539b94d8f83377fde081",
     "data/source/characters.csv": "09e2e592c79a67c20508108f2164ae714c97367961d1447f19bd383892672670",
     "data/source/character_units.csv": "d3b32a773e1149c1ca321a9a38cf0a09d3d2f07a3bee76d754322b8f47353762",
-    "data/source/songs.csv": "421dc5541f1c9bd5a2a5a765244f9d33304150acb67fdb513a74af0dc9d76b39",
-    "data/source/song_placements.csv": "c1fb7d60856684332d36f89111e9aab6bc109190d986e0f00f48f774662a30e7",
+    "data/source/songs.csv": "991df34cf53e3fd9aae98bc67e57b9cab6d1b18af1537dddb406ccc6db2b6e95",
+    "data/source/song_placements.csv": "a55d34ebf22dc13c862da110f688a80e57f4ca4086da587d90e7f1ae736c568e",
     "data/source/labels.csv": "d7f4f0de6a2095cc6bbe58bf932fdd55cc8a64eba08906a0029c2f99c33991f4",
-    "data/source/song_labels.csv": "4296ecc42e5942971c7d2010998da23420423a87b5a6735f9cb2f9bc96904c8e",
-    "data/source/positions.csv": "43da9adf97f95ab08f383cc2498c8f9177771bfac5e4a3096898a08f117e4782",
+    "data/source/song_labels.csv": "ac4881774f81907780e6cb367bcde54f0366f9e7d5abfbff649c5705a86d1eb1",
+    "data/source/positions.csv": "263e65bc83b5edbb07226f6482292e77355d1e09cb719b23e523b14ce0edcfe3",
     "data/source/frequency_colors.csv": "bce9b81cb791906dd20cef66944cb2cb3b0f92e54a6cc8c38c028240e19266d5",
     "data/source/display.json": "5abac450b5089ba8a3534c28a98ae31e419576cd9fe55e99cc02d553367bb1c1"
   },
@@ -32,37 +32,37 @@
       "units": 21,
       "characters": 60,
       "character_units": 69,
-      "songs": 330,
-      "song_placements": 354,
+      "songs": 331,
+      "song_placements": 356,
       "labels": 36,
-      "song_labels": 408,
-      "positions": 3300,
+      "song_labels": 410,
+      "positions": 3310,
       "frequency_colors": 4,
-      "song_combination_sources": 330,
-      "song_units": 300,
+      "song_combination_sources": 331,
+      "song_units": 302,
       "combination_counts": 426,
-      "song_color_bands": 354,
+      "song_color_bands": 356,
       "combination_options": 35,
-      "issues": 135
+      "issues": 137
     },
     "combination_status": {
       "none": 100,
       "recorded": 121,
-      "missing": 109
+      "missing": 110
     },
     "issue_counts": {
       "missing_group_color": 4,
-      "missing_combinations": 109,
-      "missing_positions": 22
+      "missing_combinations": 110,
+      "missing_positions": 23
     },
     "free_position_cells": 54,
     "formation_kinds": {
       "fixed": 297,
-      "unknown": 22,
+      "unknown": 23,
       "mixed": 1,
       "free": 10
     },
-    "split_color_songs": 24,
+    "split_color_songs": 25,
     "distinct_combinations": 35,
     "characters_with_color_and_unit": 60,
     "multi_unit_characters": 9,
@@ -2205,6 +2205,17 @@
         "background_css": "#5F5B5D"
       },
       {
+        "song_id": "song_1dd5b3ab5836",
+        "title": "Ludus Purgatorii",
+        "release_date": "",
+        "unit_config": "Eden, UNDEAD",
+        "formation_kind": "unknown",
+        "position_count": 0,
+        "layout_status": "missing_positions",
+        "combination_status": "missing",
+        "background_css": "linear-gradient(135deg, #5F5B5D 0%, #5F5B5D 50%, #64368F 50%, #64368F 100%)"
+      },
+      {
         "song_id": "song_ce438ead8310",
         "title": "Majestic Magic",
         "release_date": "2026-11-15",
@@ -3250,17 +3261,6 @@
         "background_css": "#68C0F4"
       },
       {
-        "song_id": "song_182912272427",
-        "title": "HAO♡RABI",
-        "release_date": "2027-04-12",
-        "unit_config": "Ra*bits",
-        "formation_kind": "fixed",
-        "position_count": 4,
-        "layout_status": "complete",
-        "combination_status": "missing",
-        "background_css": "#68C0F4"
-      },
-      {
         "song_id": "song_892acb24fa11",
         "title": "ポケットに宇宙",
         "release_date": "2026-11-15",
@@ -3308,6 +3308,17 @@
         "song_id": "song_3d5ab217088e",
         "title": "FALLIN' LOVE=IT'S WONDERLAND",
         "release_date": "2026-11-15",
+        "unit_config": "Ra*bits",
+        "formation_kind": "fixed",
+        "position_count": 4,
+        "layout_status": "complete",
+        "combination_status": "missing",
+        "background_css": "#68C0F4"
+      },
+      {
+        "song_id": "song_182912272427",
+        "title": "HAO♡RABI",
+        "release_date": "2027-04-12",
         "unit_config": "Ra*bits",
         "formation_kind": "fixed",
         "position_count": 4,
@@ -5500,18 +5511,25 @@
         "sort_order": 880
       },
       {
+        "song_id": "song_3b8bdf68dd7c",
+        "title": "（RE）PLAY",
+        "section_id": "unit_416c371272da",
+        "section_name": "Eden",
+        "sort_order": 881
+      },
+      {
+        "song_id": "song_1dd5b3ab5836",
+        "title": "Ludus Purgatorii",
+        "section_id": "unit_416c371272da",
+        "section_name": "Eden",
+        "sort_order": 882
+      },
+      {
         "song_id": "song_abefd121ea42",
         "title": "Absolute Perfection",
         "section_id": "unit_416c371272da",
         "section_name": "Eden",
         "sort_order": 890
-      },
-      {
-        "song_id": "song_3b8bdf68dd7c",
-        "title": "（RE）PLAY",
-        "section_id": "unit_416c371272da",
-        "section_name": "Eden",
-        "sort_order": 891
       },
       {
         "song_id": "song_f104c3f4ae56",
@@ -6130,6 +6148,13 @@
         "sort_order": 1771
       },
       {
+        "song_id": "song_1dd5b3ab5836",
+        "title": "Ludus Purgatorii",
+        "section_id": "unit_7e3bd6882771",
+        "section_name": "UNDEAD",
+        "sort_order": 1772
+      },
+      {
         "song_id": "song_ecb21c17047a",
         "title": "Break the Prison",
         "section_id": "unit_7e3bd6882771",
@@ -6214,13 +6239,6 @@
         "sort_order": 1910
       },
       {
-        "song_id": "song_182912272427",
-        "title": "HAO♡RABI",
-        "section_id": "unit_bea4a935a32a",
-        "section_name": "Ra*bits",
-        "sort_order": 1915
-      },
-      {
         "song_id": "song_892acb24fa11",
         "title": "ポケットに宇宙",
         "section_id": "unit_bea4a935a32a",
@@ -6254,6 +6272,13 @@
         "section_id": "unit_bea4a935a32a",
         "section_name": "Ra*bits",
         "sort_order": 1950
+      },
+      {
+        "song_id": "song_182912272427",
+        "title": "HAO♡RABI",
+        "section_id": "unit_bea4a935a32a",
+        "section_name": "Ra*bits",
+        "sort_order": 1951
       },
       {
         "song_id": "song_3d5ab217088e",
@@ -8120,6 +8145,16 @@
         "tag_order": 1
       },
       {
+        "song_id": "song_1dd5b3ab5836",
+        "label_id": "label_416c371272da",
+        "tag_order": 1
+      },
+      {
+        "song_id": "song_1dd5b3ab5836",
+        "label_id": "label_7e3bd6882771",
+        "tag_order": 2
+      },
+      {
         "song_id": "song_ce438ead8310",
         "label_id": "label_92301942e6fe",
         "tag_order": 1
@@ -8640,11 +8675,6 @@
         "tag_order": 1
       },
       {
-        "song_id": "song_182912272427",
-        "label_id": "label_bea4a935a32a",
-        "tag_order": 1
-      },
-      {
         "song_id": "song_892acb24fa11",
         "label_id": "label_bea4a935a32a",
         "tag_order": 1
@@ -8671,6 +8701,11 @@
       },
       {
         "song_id": "song_3d5ab217088e",
+        "label_id": "label_bea4a935a32a",
+        "tag_order": 1
+      },
+      {
+        "song_id": "song_182912272427",
         "label_id": "label_bea4a935a32a",
         "tag_order": 1
       },
@@ -17407,6 +17442,96 @@
         "unit_id": ""
       },
       {
+        "song_id": "song_1dd5b3ab5836",
+        "position": 1,
+        "character_id": "",
+        "slot_type": "empty",
+        "label_id": "",
+        "display_name": "",
+        "unit_id": ""
+      },
+      {
+        "song_id": "song_1dd5b3ab5836",
+        "position": 2,
+        "character_id": "",
+        "slot_type": "empty",
+        "label_id": "",
+        "display_name": "",
+        "unit_id": ""
+      },
+      {
+        "song_id": "song_1dd5b3ab5836",
+        "position": 3,
+        "character_id": "",
+        "slot_type": "empty",
+        "label_id": "",
+        "display_name": "",
+        "unit_id": ""
+      },
+      {
+        "song_id": "song_1dd5b3ab5836",
+        "position": 4,
+        "character_id": "",
+        "slot_type": "empty",
+        "label_id": "",
+        "display_name": "",
+        "unit_id": ""
+      },
+      {
+        "song_id": "song_1dd5b3ab5836",
+        "position": 5,
+        "character_id": "",
+        "slot_type": "empty",
+        "label_id": "",
+        "display_name": "",
+        "unit_id": ""
+      },
+      {
+        "song_id": "song_1dd5b3ab5836",
+        "position": 6,
+        "character_id": "",
+        "slot_type": "empty",
+        "label_id": "",
+        "display_name": "",
+        "unit_id": ""
+      },
+      {
+        "song_id": "song_1dd5b3ab5836",
+        "position": 7,
+        "character_id": "",
+        "slot_type": "empty",
+        "label_id": "",
+        "display_name": "",
+        "unit_id": ""
+      },
+      {
+        "song_id": "song_1dd5b3ab5836",
+        "position": 8,
+        "character_id": "",
+        "slot_type": "empty",
+        "label_id": "",
+        "display_name": "",
+        "unit_id": ""
+      },
+      {
+        "song_id": "song_1dd5b3ab5836",
+        "position": 9,
+        "character_id": "",
+        "slot_type": "empty",
+        "label_id": "",
+        "display_name": "",
+        "unit_id": ""
+      },
+      {
+        "song_id": "song_1dd5b3ab5836",
+        "position": 10,
+        "character_id": "",
+        "slot_type": "empty",
+        "label_id": "",
+        "display_name": "",
+        "unit_id": ""
+      },
+      {
         "song_id": "song_ce438ead8310",
         "position": 1,
         "character_id": "char_23922c4d7cbe",
@@ -25957,96 +26082,6 @@
         "unit_id": ""
       },
       {
-        "song_id": "song_182912272427",
-        "position": 1,
-        "character_id": "char_a101b51f6096",
-        "slot_type": "fixed",
-        "label_id": "",
-        "display_name": "友也",
-        "unit_id": ""
-      },
-      {
-        "song_id": "song_182912272427",
-        "position": 2,
-        "character_id": "char_4fb0564451ee",
-        "slot_type": "fixed",
-        "label_id": "",
-        "display_name": "兔",
-        "unit_id": ""
-      },
-      {
-        "song_id": "song_182912272427",
-        "position": 3,
-        "character_id": "char_ecacd35ade7c",
-        "slot_type": "fixed",
-        "label_id": "",
-        "display_name": "光",
-        "unit_id": ""
-      },
-      {
-        "song_id": "song_182912272427",
-        "position": 4,
-        "character_id": "char_defd9a74d2d7",
-        "slot_type": "fixed",
-        "label_id": "",
-        "display_name": "创",
-        "unit_id": ""
-      },
-      {
-        "song_id": "song_182912272427",
-        "position": 5,
-        "character_id": "",
-        "slot_type": "empty",
-        "label_id": "",
-        "display_name": "",
-        "unit_id": ""
-      },
-      {
-        "song_id": "song_182912272427",
-        "position": 6,
-        "character_id": "",
-        "slot_type": "empty",
-        "label_id": "",
-        "display_name": "",
-        "unit_id": ""
-      },
-      {
-        "song_id": "song_182912272427",
-        "position": 7,
-        "character_id": "",
-        "slot_type": "empty",
-        "label_id": "",
-        "display_name": "",
-        "unit_id": ""
-      },
-      {
-        "song_id": "song_182912272427",
-        "position": 8,
-        "character_id": "",
-        "slot_type": "empty",
-        "label_id": "",
-        "display_name": "",
-        "unit_id": ""
-      },
-      {
-        "song_id": "song_182912272427",
-        "position": 9,
-        "character_id": "",
-        "slot_type": "empty",
-        "label_id": "",
-        "display_name": "",
-        "unit_id": ""
-      },
-      {
-        "song_id": "song_182912272427",
-        "position": 10,
-        "character_id": "",
-        "slot_type": "empty",
-        "label_id": "",
-        "display_name": "",
-        "unit_id": ""
-      },
-      {
         "song_id": "song_892acb24fa11",
         "position": 1,
         "character_id": "char_a101b51f6096",
@@ -26489,6 +26524,96 @@
       },
       {
         "song_id": "song_3d5ab217088e",
+        "position": 10,
+        "character_id": "",
+        "slot_type": "empty",
+        "label_id": "",
+        "display_name": "",
+        "unit_id": ""
+      },
+      {
+        "song_id": "song_182912272427",
+        "position": 1,
+        "character_id": "char_ecacd35ade7c",
+        "slot_type": "fixed",
+        "label_id": "",
+        "display_name": "光",
+        "unit_id": ""
+      },
+      {
+        "song_id": "song_182912272427",
+        "position": 2,
+        "character_id": "char_a101b51f6096",
+        "slot_type": "fixed",
+        "label_id": "",
+        "display_name": "友也",
+        "unit_id": ""
+      },
+      {
+        "song_id": "song_182912272427",
+        "position": 3,
+        "character_id": "char_4fb0564451ee",
+        "slot_type": "fixed",
+        "label_id": "",
+        "display_name": "兔",
+        "unit_id": ""
+      },
+      {
+        "song_id": "song_182912272427",
+        "position": 4,
+        "character_id": "char_defd9a74d2d7",
+        "slot_type": "fixed",
+        "label_id": "",
+        "display_name": "创",
+        "unit_id": ""
+      },
+      {
+        "song_id": "song_182912272427",
+        "position": 5,
+        "character_id": "",
+        "slot_type": "empty",
+        "label_id": "",
+        "display_name": "",
+        "unit_id": ""
+      },
+      {
+        "song_id": "song_182912272427",
+        "position": 6,
+        "character_id": "",
+        "slot_type": "empty",
+        "label_id": "",
+        "display_name": "",
+        "unit_id": ""
+      },
+      {
+        "song_id": "song_182912272427",
+        "position": 7,
+        "character_id": "",
+        "slot_type": "empty",
+        "label_id": "",
+        "display_name": "",
+        "unit_id": ""
+      },
+      {
+        "song_id": "song_182912272427",
+        "position": 8,
+        "character_id": "",
+        "slot_type": "empty",
+        "label_id": "",
+        "display_name": "",
+        "unit_id": ""
+      },
+      {
+        "song_id": "song_182912272427",
+        "position": 9,
+        "character_id": "",
+        "slot_type": "empty",
+        "label_id": "",
+        "display_name": "",
+        "unit_id": ""
+      },
+      {
+        "song_id": "song_182912272427",
         "position": 10,
         "character_id": "",
         "slot_type": "empty",
@@ -39825,6 +39950,11 @@
         "status": "recorded"
       },
       {
+        "song_id": "song_1dd5b3ab5836",
+        "raw_text": "",
+        "status": "missing"
+      },
+      {
         "song_id": "song_ce438ead8310",
         "raw_text": "14，34，123，123，",
         "status": "recorded"
@@ -40300,11 +40430,6 @@
         "status": "missing"
       },
       {
-        "song_id": "song_182912272427",
-        "raw_text": "",
-        "status": "missing"
-      },
-      {
         "song_id": "song_892acb24fa11",
         "raw_text": "46，35，56，56，34，12，13，24，",
         "status": "recorded"
@@ -40326,6 +40451,11 @@
       },
       {
         "song_id": "song_3d5ab217088e",
+        "raw_text": "",
+        "status": "missing"
+      },
+      {
+        "song_id": "song_182912272427",
         "raw_text": "",
         "status": "missing"
       },
@@ -41641,6 +41771,18 @@
         "tag_order": 1
       },
       {
+        "song_id": "song_1dd5b3ab5836",
+        "unit_id": "unit_416c371272da",
+        "unit_order": 1,
+        "tag_order": 1
+      },
+      {
+        "song_id": "song_1dd5b3ab5836",
+        "unit_id": "unit_7e3bd6882771",
+        "unit_order": 2,
+        "tag_order": 2
+      },
+      {
         "song_id": "song_ce438ead8310",
         "unit_id": "unit_92301942e6fe",
         "unit_order": 1,
@@ -42259,12 +42401,6 @@
         "tag_order": 1
       },
       {
-        "song_id": "song_182912272427",
-        "unit_id": "unit_bea4a935a32a",
-        "unit_order": 1,
-        "tag_order": 1
-      },
-      {
         "song_id": "song_892acb24fa11",
         "unit_id": "unit_bea4a935a32a",
         "unit_order": 1,
@@ -42296,6 +42432,12 @@
       },
       {
         "song_id": "song_3d5ab217088e",
+        "unit_id": "unit_bea4a935a32a",
+        "unit_order": 1,
+        "tag_order": 1
+      },
+      {
+        "song_id": "song_182912272427",
         "unit_id": "unit_bea4a935a32a",
         "unit_order": 1,
         "tag_order": 1
@@ -46724,6 +46866,24 @@
         "end_percent": 100.0
       },
       {
+        "song_id": "song_1dd5b3ab5836",
+        "band_order": 1,
+        "unit_id": "unit_416c371272da",
+        "label_id": "label_416c371272da",
+        "color": "#5F5B5D",
+        "start_percent": 0.0,
+        "end_percent": 50.0
+      },
+      {
+        "song_id": "song_1dd5b3ab5836",
+        "band_order": 2,
+        "unit_id": "unit_7e3bd6882771",
+        "label_id": "label_7e3bd6882771",
+        "color": "#64368F",
+        "start_percent": 50.0,
+        "end_percent": 100.0
+      },
+      {
         "song_id": "song_ce438ead8310",
         "band_order": 1,
         "unit_id": "unit_92301942e6fe",
@@ -47651,15 +47811,6 @@
         "end_percent": 100.0
       },
       {
-        "song_id": "song_182912272427",
-        "band_order": 1,
-        "unit_id": "unit_bea4a935a32a",
-        "label_id": "label_bea4a935a32a",
-        "color": "#68C0F4",
-        "start_percent": 0.0,
-        "end_percent": 100.0
-      },
-      {
         "song_id": "song_892acb24fa11",
         "band_order": 1,
         "unit_id": "unit_bea4a935a32a",
@@ -47706,6 +47857,15 @@
       },
       {
         "song_id": "song_3d5ab217088e",
+        "band_order": 1,
+        "unit_id": "unit_bea4a935a32a",
+        "label_id": "label_bea4a935a32a",
+        "color": "#68C0F4",
+        "start_percent": 0.0,
+        "end_percent": 100.0
+      },
+      {
+        "song_id": "song_182912272427",
         "band_order": 1,
         "unit_id": "unit_bea4a935a32a",
         "label_id": "label_bea4a935a32a",
@@ -49552,6 +49712,18 @@
       },
       {
         "kind": "missing_positions",
+        "entity_id": "song_1dd5b3ab5836",
+        "source_file": "data/source/positions.csv",
+        "detail": "《Ludus Purgatorii》站位正在录入。"
+      },
+      {
+        "kind": "missing_combinations",
+        "entity_id": "song_1dd5b3ab5836",
+        "source_file": "data/source/songs.csv",
+        "detail": "《Ludus Purgatorii》数字组合原始序列正在录入。"
+      },
+      {
+        "kind": "missing_positions",
         "entity_id": "song_3e7459480923",
         "source_file": "data/source/positions.csv",
         "detail": "《The Bible of The “Eden”》站位正在录入。"
@@ -49702,12 +49874,6 @@
       },
       {
         "kind": "missing_combinations",
-        "entity_id": "song_182912272427",
-        "source_file": "data/source/songs.csv",
-        "detail": "《HAO♡RABI》数字组合原始序列正在录入。"
-      },
-      {
-        "kind": "missing_combinations",
         "entity_id": "song_25d88633ff52",
         "source_file": "data/source/songs.csv",
         "detail": "《ハレノヒSugar Wave》数字组合原始序列正在录入。"
@@ -49717,6 +49883,12 @@
         "entity_id": "song_3d5ab217088e",
         "source_file": "data/source/songs.csv",
         "detail": "《FALLIN' LOVE=IT'S WONDERLAND》数字组合原始序列正在录入。"
+      },
+      {
+        "kind": "missing_combinations",
+        "entity_id": "song_182912272427",
+        "source_file": "data/source/songs.csv",
+        "detail": "《HAO♡RABI》数字组合原始序列正在录入。"
       },
       {
         "kind": "missing_combinations",

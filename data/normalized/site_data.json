@@ -1361,14 +1361,19 @@
       "sortOrder": 880
     },
     {
+      "songId": "song_3b8bdf68dd7c",
+      "sectionId": "unit_416c371272da",
+      "sortOrder": 881
+    },
+    {
+      "songId": "song_1dd5b3ab5836",
+      "sectionId": "unit_416c371272da",
+      "sortOrder": 882
+    },
+    {
       "songId": "song_abefd121ea42",
       "sectionId": "unit_416c371272da",
       "sortOrder": 890
-    },
-    {
-      "songId": "song_3b8bdf68dd7c",
-      "sectionId": "unit_416c371272da",
-      "sortOrder": 891
     },
     {
       "songId": "song_f104c3f4ae56",
@@ -1811,6 +1816,11 @@
       "sortOrder": 1771
     },
     {
+      "songId": "song_1dd5b3ab5836",
+      "sectionId": "unit_7e3bd6882771",
+      "sortOrder": 1772
+    },
+    {
       "songId": "song_ecb21c17047a",
       "sectionId": "unit_7e3bd6882771",
       "sortOrder": 1790
@@ -1871,11 +1881,6 @@
       "sortOrder": 1910
     },
     {
-      "songId": "song_182912272427",
-      "sectionId": "unit_bea4a935a32a",
-      "sortOrder": 1915
-    },
-    {
       "songId": "song_892acb24fa11",
       "sectionId": "unit_bea4a935a32a",
       "sortOrder": 1920
@@ -1899,6 +1904,11 @@
       "songId": "song_25d88633ff52",
       "sectionId": "unit_bea4a935a32a",
       "sortOrder": 1950
+    },
+    {
+      "songId": "song_182912272427",
+      "sectionId": "unit_bea4a935a32a",
+      "sortOrder": 1951
     },
     {
       "songId": "song_3d5ab217088e",
@@ -11315,6 +11325,101 @@
       "combinationStatus": "recorded"
     },
     {
+      "id": "song_1dd5b3ab5836",
+      "title": "Ludus Purgatorii",
+      "unitIds": [
+        "unit_416c371272da",
+        "unit_7e3bd6882771"
+      ],
+      "labelIds": [
+        "label_416c371272da",
+        "label_7e3bd6882771"
+      ],
+      "unitConfig": "Eden, UNDEAD",
+      "releaseDate": null,
+      "positions": [
+        {
+          "position": 1,
+          "characterId": null,
+          "label": "",
+          "kind": "empty",
+          "unitId": null
+        },
+        {
+          "position": 2,
+          "characterId": null,
+          "label": "",
+          "kind": "empty",
+          "unitId": null
+        },
+        {
+          "position": 3,
+          "characterId": null,
+          "label": "",
+          "kind": "empty",
+          "unitId": null
+        },
+        {
+          "position": 4,
+          "characterId": null,
+          "label": "",
+          "kind": "empty",
+          "unitId": null
+        },
+        {
+          "position": 5,
+          "characterId": null,
+          "label": "",
+          "kind": "empty",
+          "unitId": null
+        },
+        {
+          "position": 6,
+          "characterId": null,
+          "label": "",
+          "kind": "empty",
+          "unitId": null
+        },
+        {
+          "position": 7,
+          "characterId": null,
+          "label": "",
+          "kind": "empty",
+          "unitId": null
+        },
+        {
+          "position": 8,
+          "characterId": null,
+          "label": "",
+          "kind": "empty",
+          "unitId": null
+        },
+        {
+          "position": 9,
+          "characterId": null,
+          "label": "",
+          "kind": "empty",
+          "unitId": null
+        },
+        {
+          "position": 10,
+          "characterId": null,
+          "label": "",
+          "kind": "empty",
+          "unitId": null
+        }
+      ],
+      "combinations": [],
+      "backgroundCss": "linear-gradient(135deg, #5F5B5D 0%, #5F5B5D 50%, #64368F 50%, #64368F 100%)",
+      "colors": [
+        "#5F5B5D",
+        "#64368F"
+      ],
+      "formationKind": "unknown",
+      "layoutStatus": "missing_positions",
+      "combinationStatus": "missing"
+    },
+    {
       "id": "song_ce438ead8310",
       "title": "Majestic Magic",
       "unitIds": [
@@ -20658,98 +20763,6 @@
       "combinationStatus": "missing"
     },
     {
-      "id": "song_182912272427",
-      "title": "HAO♡RABI",
-      "unitIds": [
-        "unit_bea4a935a32a"
-      ],
-      "labelIds": [
-        "label_bea4a935a32a"
-      ],
-      "unitConfig": "Ra*bits",
-      "releaseDate": "2027-04-12",
-      "positions": [
-        {
-          "position": 1,
-          "characterId": "char_a101b51f6096",
-          "label": "友也",
-          "kind": "fixed",
-          "unitId": null
-        },
-        {
-          "position": 2,
-          "characterId": "char_4fb0564451ee",
-          "label": "兔",
-          "kind": "fixed",
-          "unitId": null
-        },
-        {
-          "position": 3,
-          "characterId": "char_ecacd35ade7c",
-          "label": "光",
-          "kind": "fixed",
-          "unitId": null
-        },
-        {
-          "position": 4,
-          "characterId": "char_defd9a74d2d7",
-          "label": "创",
-          "kind": "fixed",
-          "unitId": null
-        },
-        {
-          "position": 5,
-          "characterId": null,
-          "label": "",
-          "kind": "empty",
-          "unitId": null
-        },
-        {
-          "position": 6,
-          "characterId": null,
-          "label": "",
-          "kind": "empty",
-          "unitId": null
-        },
-        {
-          "position": 7,
-          "characterId": null,
-          "label": "",
-          "kind": "empty",
-          "unitId": null
-        },
-        {
-          "position": 8,
-          "characterId": null,
-          "label": "",
-          "kind": "empty",
-          "unitId": null
-        },
-        {
-          "position": 9,
-          "characterId": null,
-          "label": "",
-          "kind": "empty",
-          "unitId": null
-        },
-        {
-          "position": 10,
-          "characterId": null,
-          "label": "",
-          "kind": "empty",
-          "unitId": null
-        }
-      ],
-      "combinations": [],
-      "backgroundCss": "#68C0F4",
-      "colors": [
-        "#68C0F4"
-      ],
-      "formationKind": "fixed",
-      "layoutStatus": "complete",
-      "combinationStatus": "missing"
-    },
-    {
       "id": "song_892acb24fa11",
       "title": "ポケットに宇宙",
       "unitIds": [
@@ -21222,6 +21235,98 @@
           "label": "兔",
           "kind": "fixed",
           "unitId": "unit_bea4a935a32a"
+        },
+        {
+          "position": 5,
+          "characterId": null,
+          "label": "",
+          "kind": "empty",
+          "unitId": null
+        },
+        {
+          "position": 6,
+          "characterId": null,
+          "label": "",
+          "kind": "empty",
+          "unitId": null
+        },
+        {
+          "position": 7,
+          "characterId": null,
+          "label": "",
+          "kind": "empty",
+          "unitId": null
+        },
+        {
+          "position": 8,
+          "characterId": null,
+          "label": "",
+          "kind": "empty",
+          "unitId": null
+        },
+        {
+          "position": 9,
+          "characterId": null,
+          "label": "",
+          "kind": "empty",
+          "unitId": null
+        },
+        {
+          "position": 10,
+          "characterId": null,
+          "label": "",
+          "kind": "empty",
+          "unitId": null
+        }
+      ],
+      "combinations": [],
+      "backgroundCss": "#68C0F4",
+      "colors": [
+        "#68C0F4"
+      ],
+      "formationKind": "fixed",
+      "layoutStatus": "complete",
+      "combinationStatus": "missing"
+    },
+    {
+      "id": "song_182912272427",
+      "title": "HAO♡RABI",
+      "unitIds": [
+        "unit_bea4a935a32a"
+      ],
+      "labelIds": [
+        "label_bea4a935a32a"
+      ],
+      "unitConfig": "Ra*bits",
+      "releaseDate": "2027-04-12",
+      "positions": [
+        {
+          "position": 1,
+          "characterId": "char_ecacd35ade7c",
+          "label": "光",
+          "kind": "fixed",
+          "unitId": null
+        },
+        {
+          "position": 2,
+          "characterId": "char_a101b51f6096",
+          "label": "友也",
+          "kind": "fixed",
+          "unitId": null
+        },
+        {
+          "position": 3,
+          "characterId": "char_4fb0564451ee",
+          "label": "兔",
+          "kind": "fixed",
+          "unitId": null
+        },
+        {
+          "position": 4,
+          "characterId": "char_defd9a74d2d7",
+          "label": "创",
+          "kind": "fixed",
+          "unitId": null
         },
         {
           "position": 5,
