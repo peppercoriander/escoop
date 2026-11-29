@@ -78,7 +78,7 @@ function Catalog({ site }: { site: SiteData }) {
     <section className={cn('results')} aria-labelledby="results-title">
       <div className={cn('results-toolbar')}><h2 id="results-title">歌曲一览 <span id="result-count" role="status" aria-live="polite">{songCount} / {site.songs.length}</span></h2></div>
       <ResponsiveSongTable hidden={!rows.length}>
-        <table><caption className={cn('sr-only')}>处理后的站位信息、歌曲名及按位置排列的成员信息</caption><colgroup><col className={cn('combination-column')} /><col className={cn('song-column')} /><col span={10} className={cn('member-column')} /></colgroup><thead><tr><th rowSpan={2} scope="col"><span className={cn('combination-content')}>站位信息</span></th><th className={cn('sticky-song-heading')} rowSpan={2} scope="col"><span className={cn('song-title')}>歌曲名</span></th><th colSpan={10} scope="colgroup">成员信息</th></tr><tr>{Array.from({ length: 10 }, (_, i) => <th key={i} scope="col">{i + 1}</th>)}</tr></thead>
+        <table><caption className={cn('sr-only')}>处理后的站位信息、歌曲名及按位置排列的成员信息</caption><colgroup><col className={cn('combination-column')} /><col className={cn('song-column')} />{Array.from({ length: 10 }, (_, i) => <col key={i} className={cn('member-column')} />)}</colgroup><thead><tr><th rowSpan={2} scope="col"><span className={cn('combination-content')}>站位信息</span></th><th className={cn('sticky-song-heading')} rowSpan={2} scope="col"><span className={cn('song-title')}>歌曲名</span></th><th colSpan={10} scope="colgroup">成员信息</th></tr><tr>{Array.from({ length: 10 }, (_, i) => <th key={i} scope="col">{i + 1}</th>)}</tr></thead>
           <tbody>{rows.map(({ song, section, sectionId }) => {
             const released = isSongReleased(song.releaseDate, today);
             const isNew = previousSection !== sectionId;
