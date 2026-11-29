@@ -1,4 +1,4 @@
-import { Fragment, useEffect, useMemo, useState } from 'react';
+import { Fragment, useEffect, useMemo, useState, type CSSProperties } from 'react';
 import { encodeAssetPath, characterCellStyle, songCellStyle, isSongReleased } from './lib/song-data.mjs';
 import { createCatalogState, toggleCatalogState, selectSongRows, visibleMembers, positionOptions } from './lib/catalog.mjs';
 import FloatingReset from './FloatingReset';
@@ -86,7 +86,7 @@ function Catalog({ site }: { site: SiteData }) {
             return <Fragment key={`${sectionId}:${song.id}`}>
               {isNew && <tr className={cn('group-heading')}><th colSpan={12}>{section.group.name}{section.unit && ` / ${section.unit.name}`}</th></tr>}
               <tr className={cn('song-row')} data-song-id={song.id} data-section-id={sectionId}>
-                <td className={cn('combination-cell')}>{song.combinations.map(combo => <span key={combo.value} className={cn('combination', selection.combinations.includes(combo.value) ? 'is-match' : '')} style={{ color: combo.color }} title={`${combo.value} · 出现 ${combo.count} 次`} aria-label={`${combo.value} · 出现 ${combo.count} 次`}>{combo.value}</span>)}{(!song.combinations.length || song.combinationStatus === 'partial') && <span className={cn('pending')}>{song.combinationStatus === 'none' ? '无' : song.combinationStatus === 'partial' ? '部分待确认' : '待录入'}</span>}</td>
+                <td className={cn('combination-cell')}>{song.combinations.map(combo => <span key={combo.value} className={cn('combination', selection.combinations.includes(combo.value) ? 'is-match' : '')} style={{ '--combination-color': combo.color } as CSSProperties} title={`${combo.value} · 出现 ${combo.count} 次`} aria-label={`${combo.value} · 出现 ${combo.count} 次`}>{combo.value}</span>)}{(!song.combinations.length || song.combinationStatus === 'partial') && <span className={cn('pending')}>{song.combinationStatus === 'none' ? '无' : song.combinationStatus === 'partial' ? '部分待确认' : '待录入'}</span>}</td>
                 <td className={cn('song-cell')} style={songCellStyle(song)} title={`${song.title} · ${song.unitConfig}`}>{song.title}</td>
                 {song.positions.map(position => {
                   const label = `${position.position} 号位 · ${position.kind === 'empty' ? '未录入' : position.kind === 'free' ? '自由站位' : position.label}`;
